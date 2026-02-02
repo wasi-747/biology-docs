@@ -1,0 +1,71 @@
+site_name: Biology for Engineers - BIO3105
+site_description: Complete study materials for BIO3105 Final Exam - United International University
+site_author: Biology Study Group
+site_url: ""
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.copy
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    logo: material/dna
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com
+
+nav:
+  - Home: index.md
+  - 📚 Syllabus Topics:
+      - Immunity & Immune System: topics/immunity.md
+      - Brain Computer Interface: topics/bci.md
+      - Biological Databases: topics/biological-database.md
+      - System & Synthetic Biology: topics/system-synthetic-biology.md
+      - Structural Biology: topics/structural-biology.md
+  - 📝 Exam Analysis:
+      - Question Analysis & Importance: exam-analysis/question-analysis.md
+      - Final Exam Questions: exam-analysis/final-questions.md
+      - Mid Exam Questions: exam-analysis/mid-questions.md
+  - 📓 Hand Notes: hand-notes/index.md
+  - 📖 Quick Reference: quick-reference.md

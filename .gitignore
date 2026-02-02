@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+site/
+.DS_Store
+*.json
+extract_content.py
